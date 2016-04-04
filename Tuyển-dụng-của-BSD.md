@@ -1,4 +1,5 @@
 BSD chuyên cung cấp dịch vụ tư vấn triển khai các giải pháp quản trị doanh nghiệp ERP, CRM, và BI dựa trên nền các giải pháp của các tập đoàn phần mềm hàng đầu trên thế giới
+
 1.Microsoft Dynamics CRM: giải pháp quản trị mối quan hệ khách hàng với việc tập trung vào quản trị các hoạt động: marketing, kinh doanh và chăm sóc khách hàng. Giải pháp mang lại cho nhà quản trị sự thấu hiểu khách hàng của mình, sâu sắc với các yêu cầu của khách hàng, tăng cường nhận thức và tác động lẫn nhau với khách hàng nhằm đưa các hoạt động thương mại lên tính chất bền vững với nền tảng cả hai cùng có lợi (win-win)
 
 2. Microsoft Dynamics AX: mang đến cho nhà quản trị giải pháp hàng đầu về quản lý nội bộ, đưa các qui trình vào vận hành trong doanh nghiệp của bạn từ việc mua hàng, bán hàng, xuất nhập tồn kho, thanh toán và kế toán phải trả cho nhà cung cấp, kế toán phải thu của khách hàng, kế toán tổng hợp, quản lý sản xuất, quản lý bản hành bảo trì nhà máy, tổng hợp số liệu của các đơn vị thành viên,... với các qui trình chặt chẽ nhằm đảm bảo rủi ro đến mức thấp nhất cho nhà quản trị với các hoạt động tinh gọn nhất.
